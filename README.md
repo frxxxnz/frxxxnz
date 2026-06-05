@@ -62,30 +62,22 @@
 
 <br>
 
-> Code is never finished. It only becomes slightly less terrible over time.
-
-> Every commit I make is essentially just a small, desperate apology to my future self. Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard.
-
-<br clear="right"/>
-<br>
-
 <div align="center">
-  <img src="https://i.postimg.cc/rsR3Knzs/Whats-App-Image-2026-03-05-at-11-05-19-PM.jpg" width="100%">
+  <img src="https://i.postimg.cc/9F5QXzjR/stats-ban.jpg" width="100%">
   <br>
 </div>
 
 
 <p align="center">
   <!-- Tarjeta de Lenguajes Forzada a Blanco y Negro -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=seskho&show_icons=true&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&icon_color=ffffff&title_color=ffffff" alt="Estadísticas seskho" width="55%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=seskho&show_icons=true&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&icon_color=ffffff&title_color=ffffff" alt="Estadísticas seskho" width="64%" />
   
   <!-- Sub-tarjeta de Métricas en escala de grises -->
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=seskho&layout=donut&theme=neutral&hide_border=true" alt="Lenguajes seskho" width="42%" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=seskho&layout=donut&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff" alt="Lenguajes seskho" width="31%" />
 </p>
-
 <!-- Gráfico de Línea de Contribuciones Dinámico en Blanco y Negro -->
 <p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=seskho&theme=github-dark&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true" width="97%" alt="Activity Graph seskho" />
+  <img src="https://activity-graph.vercel.app/graph?username=seskho&theme=github-dark&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true" width="95%" alt="Activity Graph seskho" />
 </p>
 
 
