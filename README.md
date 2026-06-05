@@ -1,20 +1,22 @@
 <!-- HEADER BANNER PERSONALIZADO -->
 <a href="https://github.com/seskho">
-  <img src="https://i.pinimg.com/1200x/61/c6/9d/61c69d3d12c372f7149edb1e7733aa17.jpg" width="100%" alt="seskho Banner"/>
+  <img src="https://i.pinimg.com/1200x/27/58/c4/2758c4e92fed90c0766d749a074393d4.jpg" width="100%" alt="seskho Banner"/>
 </a>
 
 <!-- BADGES DINÁMICAS EN BLANCO Y NEGRO PURO -->
 <div align="center">
+  <!-- Stars Dinámicas -->
   <a href="https://github.com/seskho?tab=repositories">
-    <img alt="Stars" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=000000&labelColor=000000&label=STARS&query=%24.stars&url=https%3A%2F%2Fgithub-readme-stats-sigma-five.vercel.app%2Fapi%2Fapi%3Fusername%3Dseskho" />
+    <img alt="Stars" src="https://img.shields.io/github/stars/seskho?style=for-the-badge&color=000000&labelColor=000000&label=STARS" />
   </a>
   &nbsp;
+  <!-- Forks Dinámicos -->
   <a href="https://github.com/seskho?tab=repositories">
-    <img alt="Forks" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=000000&labelColor=000000&label=FORKS&query=%24.forks&url=https%3A%2F%2Fgithub-readme-stats-sigma-five.vercel.app%2Fapi%2Fapi%3Fusername%3Dseskho" />
+    <img alt="Repositories" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=000000&labelColor=000000&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fseskho" />
   </a>
-  &nbsp;
+  <!-- Followers Dinámicos -->
   <a href="https://github.com/seskho?tab=followers">
-    <img alt="Followers" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=000000&labelColor=000000&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fgithub-readme-stats-sigma-five.vercel.app%2Fapi%2Fapi%3Fusername%3Dseskho" />
+    <img alt="Followers" src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=000000&labelColor=000000&label=FOLLOWERS&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fseskho" />
   </a>
 </div>
 <br>
@@ -27,7 +29,7 @@
 
 <div align="justify">
   <h3>Hey there! I’m Francesco</h3>
-  I'm a Computer Science student at <b>UPC, Peru</b> 🇵🇪. Fueled by high-performance systems, clean architecture, and an unhealthy obsession with minimalist dark themes. By day, I deep-dive into advanced data structures, algorithmic complexity, and cloud infrastructure optimization. By night, I build automated workflows and web architectures, translating logic into seamless backend systems. When I'm not coding, I'm usually solving competitive programming problems or managing digital solutions.
+I'm a Computer Science student at <b>UPC, Peru</b> 🇵🇪, deeply interested in backend architecture, algorithmic complexity, and cloud infrastructure. I consider myself a software engineering enthusiast, always eager to learn how to design high-performance systems and optimize data-driven applications. My focus is on mastering clean code principles and exploring robust automation workflows that solve real-world problems.
   <br><br>
   
   <hr style="border: 1px solid #333; margin-top: 10px; margin-bottom: 10px;">
