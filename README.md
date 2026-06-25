@@ -69,17 +69,15 @@ I'm a Computer Science student at <b>UPC, Peru</b> 🇵🇪, deeply interested i
   <br>
 </div>
 
-
+<!-- Métricas -->
 <p align="center">
-  <!-- Tarjeta de Lenguajes Forzada a Blanco y Negro -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=seskho&show_icons=true&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&icon_color=ffffff&title_color=ffffff" alt="Estadísticas seskho" width="64%" />
-  
-  <!-- Sub-tarjeta de Métricas en escala de grises -->
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=seskho&layout=donut&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff" alt="Lenguajes seskho" width="31%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=seskho&show_icons=true&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&icon_color=ffffff&title_color=ffffff" alt="Estadísticas seskho" width="66%" />
+<!--  Lenguajes  -->
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=seskho&layout=donut&theme=dark&hide_border=true&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff" alt="Lenguajes seskho" width="27.5%" />
 </p>
-<!-- Gráfico de Línea de Contribuciones Dinámico en Blanco y Negro -->
+<!--Contribuciones -->
 <p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=seskho&theme=github-dark&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true" width="95%" alt="Activity Graph seskho" />
+  <img src="https://activity-graph.vercel.app/graph?username=seskho&theme=github-dark&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true" width="94%" alt="Activity Graph seskho" />
 </p>
 
 
